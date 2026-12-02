@@ -1,6 +1,6 @@
 # Changelog
 
-## [12.1.0](https://github.com/plopoyop/ansible-collection-kubernetes/tree/12.1.0) (2026-11-30)
+## [12.1.0](https://github.com/plopoyop/ansible-collection-kubernetes/tree/12.1.0) (2026-12-02)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes/compare/12.0.0...12.1.0)
 
