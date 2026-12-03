@@ -10,6 +10,14 @@
 - feat\(helm\): update chart rancher \(2.15.3 → 2.16.0\) [\#485](https://github.com/plopoyop/ansible-collection-kubernetes/pull/485) ([plopoyop](https://github.com/plopoyop))
 - feat\(helm\): update chart crowdsec-web-ui \(0.73.0 → 0.74.0\) [\#484](https://github.com/plopoyop/ansible-collection-kubernetes/pull/484) ([plopoyop](https://github.com/plopoyop))
 
+## ⚙️ Dependencies
+
+- fix\(ci\): update renovatebot/github-action action \(v48.0.0 → v48.0.1\) [\#486](https://github.com/plopoyop/ansible-collection-kubernetes/pull/486) ([plopoyop](https://github.com/plopoyop))
+
+**Merged pull requests:**
+
+- fix\(deps\): update git \(2.56.0 → 2.56.1\) [\#483](https://github.com/plopoyop/ansible-collection-kubernetes/pull/483) ([plopoyop](https://github.com/plopoyop))
+
 ## [12.0.0](https://github.com/plopoyop/ansible-collection-kubernetes/tree/12.0.0) (2026-11-28)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes/compare/11.7.1...12.0.0)
