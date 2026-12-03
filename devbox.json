@@ -3,7 +3,7 @@
     "packages": [
       "ansible-doctor@8.4.4",
       "ansible-lint@25.8.2",
-      "git@2.56.0",
+      "git@2.56.1",
       "glibcLocales@2.40-66",
       "go-task@3.53.1",
       "jq@1.8.2",
