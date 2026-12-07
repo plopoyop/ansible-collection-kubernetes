@@ -1,6 +1,6 @@
 namespace: plopoyop
 name: kubernetes
-version: 12.2.0
+version: 12.2.1
 readme: README.md
 authors:
   - Clément Hubert <clement@plopoyop.me>
