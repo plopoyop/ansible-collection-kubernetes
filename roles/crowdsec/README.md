@@ -51,6 +51,7 @@ Install CrowdSec on kubernetes
   - [crowdsec_secrets_password](#crowdsec_secrets_password)
   - [crowdsec_secrets_username](#crowdsec_secrets_username)
   - [crowdsec_tls_cert_manager_enabled](#crowdsec_tls_cert_manager_enabled)
+  - [crowdsec_tls_cert_manager_secret_template](#crowdsec_tls_cert_manager_secret_template)
   - [crowdsec_tls_enabled](#crowdsec_tls_enabled)
   - [crowdsec_wait_install](#crowdsec_wait_install)
   - [crowdsec_web_ui_deployment_name](#crowdsec_web_ui_deployment_name)
@@ -744,6 +745,26 @@ Use cluster cert-manager to issue CrowdSec TLS certificates
 crowdsec_tls_cert_manager_enabled: true
 ```
 
+### crowdsec_tls_cert_manager_secret_template
+
+Annotations and labels added to the secrets cert-manager generates for the
+CrowdSec certificates. Keep both non-empty: with no annotation, label or
+reflector namespace, chart 0.24.x renders a null secretTemplate (agent,
+bouncer) or null annotations (appsec), which the Certificate CRD rejects on a
+fresh install (Helm 4 creates resources with server-side apply).
+
+**_Type:_** dict<br />
+
+#### Default value
+
+```YAML
+crowdsec_tls_cert_manager_secret_template:
+  annotations:
+    app.kubernetes.io/part-of: crowdsec
+  labels:
+    app.kubernetes.io/part-of: crowdsec
+```
+
 ### crowdsec_tls_enabled
 
 Enable mTLS between agent/appsec and LAPI. Requires cert-manager when certManager integration is used.
@@ -1032,19 +1053,15 @@ crowdsec_web_ui_service_port: 3000
 
 ## Discovered Tags
 
-**_crowdsec_**
+**_always_**
 
 **_helm_chart_**
 
 **_helm_repository_**
 
-**_install_**
-
 **_manifest_**
 
 **_namespace_**
-
-**_uninstall_**
 
 ## Dependencies
 

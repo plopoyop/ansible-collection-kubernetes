@@ -5,6 +5,7 @@ tls:
   enabled: {{ crowdsec_tls_enabled | lower }}
   certManager:
     enabled: {{ crowdsec_tls_cert_manager_enabled | lower }}
+    secretTemplate: {{ crowdsec_tls_cert_manager_secret_template | ansible.builtin.to_json }}
 
 {% if crowdsec_secrets_username or crowdsec_secrets_password %}
 secrets:
