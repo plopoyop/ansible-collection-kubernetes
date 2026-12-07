@@ -218,6 +218,20 @@ crowdsec_tls_enabled: false
 # Use cluster cert-manager to issue CrowdSec TLS certificates
 crowdsec_tls_cert_manager_enabled: true
 
+# @var crowdsec_tls_cert_manager_secret_template
+# @var crowdsec_tls_cert_manager_secret_template:type: dict
+# @var crowdsec_tls_cert_manager_secret_template:description: >
+# Annotations and labels added to the secrets cert-manager generates for the
+# CrowdSec certificates. Keep both non-empty: with no annotation, label or
+# reflector namespace, chart 0.24.x renders a null secretTemplate (agent,
+# bouncer) or null annotations (appsec), which the Certificate CRD rejects on a
+# fresh install (Helm 4 creates resources with server-side apply).
+crowdsec_tls_cert_manager_secret_template:
+  annotations:
+    app.kubernetes.io/part-of: "crowdsec"
+  labels:
+    app.kubernetes.io/part-of: "crowdsec"
+
 # Metrics configuration
 # @var crowdsec_metrics_enabled
 # @var crowdsec_metrics_enabled:type: boolean
