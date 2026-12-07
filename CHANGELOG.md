@@ -1,5 +1,13 @@
 # Changelog
 
+## [12.2.1](https://github.com/plopoyop/ansible-collection-kubernetes/tree/12.2.1) (2026-12-07)
+
+[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes/compare/12.2.0...12.2.1)
+
+## 🐛 Bug Fixes
+
+- fix\(traefik\): wait for the LoadBalancer address before reading it [\#489](https://github.com/plopoyop/ansible-collection-kubernetes/pull/489) ([plopoyop](https://github.com/plopoyop))
+
 ## [12.2.0](https://github.com/plopoyop/ansible-collection-kubernetes/tree/12.2.0) (2026-12-06)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes/compare/12.1.0...12.2.0)
