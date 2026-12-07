@@ -52,6 +52,9 @@
   tags:
     - "helm_chart"
 
+# A LoadBalancer Service exists before the cloud provider assigns its address:
+# on a fresh cluster status.loadBalancer stays {} for a minute or two (OVH),
+# and the helm wait does not cover it. Wait for the address itself.
 - name: "Get Ingress-Controller Service"
   kubernetes.core.k8s_info:
     api_version: "v1"
@@ -59,7 +62,11 @@
     name: "{{ traefik_current_instance.name }}"
     namespace: "{{ traefik_namespace }}"
   register: traefik_ingress_controller_service
-  until: traefik_ingress_controller_service is defined and ((traefik_ingress_controller_service.resources | length) > 0)
+  until:
+    - traefik_ingress_controller_service.resources | length > 0
+    - >-
+      traefik_ingress_controller_service.resources[0].spec.type != "LoadBalancer"
+      or (traefik_ingress_controller_service.resources[0].status.loadBalancer.ingress | default([]) | length > 0)
   retries: 60
   delay: 5
   tags:
@@ -70,6 +77,12 @@
     traefik_ingress_ip_addresses_list: >-
       {{ traefik_ingress_ip_addresses_list | ansible.builtin.combine({
            traefik_current_instance.name:
-             traefik_ingress_controller_service.resources[0].status.loadBalancer.ingress[0].ip,
+             (traefik_ingress_controller_service_address.ip
+              | default(traefik_ingress_controller_service_address.hostname)),
          }) }}
+  vars:
+    traefik_ingress_controller_service_address: >-
+      {{ traefik_ingress_controller_service.resources[0].status.loadBalancer.ingress[0] }}
+  # Only LoadBalancer Services get an external address.
+  when: traefik_ingress_controller_service.resources[0].status.loadBalancer.ingress | default([]) | length > 0
   changed_when: false
