@@ -6,6 +6,7 @@
 
 ## 🐛 Bug Fixes
 
+- fix\(crowdsec\): render a non-empty secretTemplate for cert-manager certificates [\#490](https://github.com/plopoyop/ansible-collection-kubernetes/pull/490) ([plopoyop](https://github.com/plopoyop))
 - fix\(traefik\): wait for the LoadBalancer address before reading it [\#489](https://github.com/plopoyop/ansible-collection-kubernetes/pull/489) ([plopoyop](https://github.com/plopoyop))
 
 ## [12.2.0](https://github.com/plopoyop/ansible-collection-kubernetes/tree/12.2.0) (2026-12-06)
