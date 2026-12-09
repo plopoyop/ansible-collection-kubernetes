@@ -1,5 +1,13 @@
 # Changelog
 
+## [12.4.0](https://github.com/plopoyop/ansible-collection-kubernetes/tree/12.4.0) (2026-12-09)
+
+[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes/compare/12.3.0...12.4.0)
+
+## ⛵ Helm Charts
+
+- feat\(helm\): update chart crowdsec-web-ui \(0.76.0 → 0.77.0\) [\#492](https://github.com/plopoyop/ansible-collection-kubernetes/pull/492) ([plopoyop](https://github.com/plopoyop))
+
 ## [12.3.0](https://github.com/plopoyop/ansible-collection-kubernetes/tree/12.3.0) (2026-12-08)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes/compare/12.2.1...12.3.0)
