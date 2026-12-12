@@ -9,13 +9,13 @@
       kubernetes.core.k8s_info:
         kind: Namespace
         name: "crowdsec"
-      register: namespace_crowdsec
-      until: namespace_crowdsec.resources | length == 0
+      register: crowdsec_namespace_info
+      until: crowdsec_namespace_info.resources | length == 0
       retries: 30
       delay: 5
       changed_when: false
 
     - name: "Assert that 'crowdsec' namespace is removed."
       ansible.builtin.assert:
-        that: namespace_crowdsec.resources | length == 0
+        that: crowdsec_namespace_info.resources | length == 0
         fail_msg: "Namespace 'crowdsec' is still present."

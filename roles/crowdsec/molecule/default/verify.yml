@@ -9,18 +9,18 @@
       kubernetes.core.k8s_info:
         kind: Namespace
         name: "crowdsec"
-      register: namespace_crowdsec
+      register: crowdsec_namespace_info
       until:
-        - namespace_crowdsec.resources | length > 0
-        - namespace_crowdsec.resources[0].status.phase == "Active"
+        - crowdsec_namespace_info.resources | length > 0
+        - crowdsec_namespace_info.resources[0].status.phase == "Active"
       retries: 30
       delay: 5
 
     - name: "Assert that 'crowdsec' namespace is active."
       ansible.builtin.assert:
         that:
-          - namespace_crowdsec.resources | length > 0
-          - namespace_crowdsec.resources[0].status.phase == "Active"
+          - crowdsec_namespace_info.resources | length > 0
+          - crowdsec_namespace_info.resources[0].status.phase == "Active"
         fail_msg: "Namespace 'crowdsec' is not active."
 
     - name: "Wait for 'crowdsec' LAPI Deployment to be deployed."

@@ -9,32 +9,32 @@
       kubernetes.core.k8s_info:
         kind: Namespace
         name: "ingress-traefik-controller"
-      register: namespace_traefik
+      register: traefik_namespace_info
       until:
-        - namespace_traefik.resources | length > 0
-        - namespace_traefik.resources[0].status.phase == "Active"
+        - traefik_namespace_info.resources | length > 0
+        - traefik_namespace_info.resources[0].status.phase == "Active"
       retries: 30
       delay: 5
 
     - name: "Assert that 'traefik' namespace is active."
       ansible.builtin.assert:
         that:
-          - namespace_traefik.resources | length > 0
-          - namespace_traefik.resources[0].status.phase == "Active"
+          - traefik_namespace_info.resources | length > 0
+          - traefik_namespace_info.resources[0].status.phase == "Active"
         fail_msg: "Namespace 'ingress-traefik-controller' is not active."
 
     - name: "Wait for 'traefik' ingress class to be defined."
       kubernetes.core.k8s_info:
         kind: IngressClass
         name: "traefik"
-      register: ingressclass
-      until: ingressclass.resources[0] is defined
+      register: traefik_ingressclass
+      until: traefik_ingressclass.resources[0] is defined
       retries: 30
       delay: 5
 
     - name: "Assert that 'traefik' ingress class is defined."
       ansible.builtin.assert:
-        that: ingressclass.resources[0] is defined
+        that: traefik_ingressclass.resources[0] is defined
         fail_msg: "IngressClass 'traefik' is not defined."
 
     - name: "Wait for 'traefik' service to be defined."
@@ -42,14 +42,14 @@
         kind: Service
         name: "traefik"
         namespace: "ingress-traefik-controller"
-      register: service
-      until: service.resources[0].status.loadBalancer.ingress is defined
+      register: traefik_service
+      until: traefik_service.resources[0].status.loadBalancer.ingress is defined
       retries: 30
       delay: 5
 
-    - name: "Assert that 'traefik' service is defined."
+    - name: "Assert that 'traefik' traefik_service is defined."
       ansible.builtin.assert:
-        that: service.resources[0].status.loadBalancer.ingress is defined
+        that: traefik_service.resources[0].status.loadBalancer.ingress is defined
         fail_msg: "Service 'traefik' has no load balancer ingress."
 
     - name: "Wait for 'redirect-to-https' middleware to be defined."
@@ -58,14 +58,14 @@
         kind: "Middleware"
         name: "redirect-to-https"
         namespace: "ingress-traefik-controller"
-      register: middleware
-      until: middleware.resources[0] is defined
+      register: traefik_middleware
+      until: traefik_middleware.resources[0] is defined
       retries: 30
       delay: 5
 
-    - name: "Assert that 'redirect-to-https' middleware is defined."
+    - name: "Assert that 'redirect-to-https' traefik_middleware is defined."
       ansible.builtin.assert:
-        that: middleware.resources[0] is defined
+        that: traefik_middleware.resources[0] is defined
         fail_msg: "Middleware 'redirect-to-https' is not defined."
 
     - name: "Wait for 'test-inflightconn' TCP middleware to be defined."
@@ -74,14 +74,14 @@
         kind: "MiddlewareTCP"
         name: "test-inflightconn"
         namespace: "ingress-traefik-controller"
-      register: middleware_tcp
-      until: middleware_tcp.resources[0] is defined
+      register: traefik_middleware_tcp
+      until: traefik_middleware_tcp.resources[0] is defined
       retries: 30
       delay: 5
 
-    - name: "Assert that 'test-inflightconn' TCP middleware is defined."
+    - name: "Assert that 'test-inflightconn' TCP traefik_middleware is defined."
       ansible.builtin.assert:
-        that: middleware_tcp.resources[0] is defined
+        that: traefik_middleware_tcp.resources[0] is defined
         fail_msg: "MiddlewareTCP 'test-inflightconn' is not defined."
 
     - name: "Wait for 'traefik' GatewayClass to be defined."
@@ -89,16 +89,16 @@
         api_version: "gateway.networking.k8s.io/v1"
         kind: "GatewayClass"
         name: "traefik"
-      register: gatewayclass
-      until: gatewayclass.resources[0] is defined
+      register: traefik_gatewayclass
+      until: traefik_gatewayclass.resources[0] is defined
       retries: 30
       delay: 5
 
     - name: "Assert that 'traefik' GatewayClass is defined."
       ansible.builtin.assert:
         that:
-          - gatewayclass.resources[0] is defined
-          - gatewayclass.resources[0].spec.controllerName == 'traefik.io/gateway-controller'
+          - traefik_gatewayclass.resources[0] is defined
+          - traefik_gatewayclass.resources[0].spec.controllerName == 'traefik.io/gateway-controller'
         fail_msg: "GatewayClass 'traefik' is not defined."
 
     - name: "Wait for 'traefik-gateway' Gateway to be defined."
@@ -107,17 +107,17 @@
         kind: "Gateway"
         name: "traefik-gateway"
         namespace: "ingress-traefik-controller"
-      register: gateway
-      until: gateway.resources[0] is defined
+      register: traefik_gateway
+      until: traefik_gateway.resources[0] is defined
       retries: 30
       delay: 5
 
     - name: "Assert that 'traefik-gateway' Gateway is defined."
       ansible.builtin.assert:
         that:
-          - gateway.resources[0] is defined
-          - gateway.resources[0].spec.gatewayClassName == 'traefik'
-          - gateway.resources[0].spec.listeners | selectattr('name', 'equalto', 'web') | list | length > 0
+          - traefik_gateway.resources[0] is defined
+          - traefik_gateway.resources[0].spec.gatewayClassName == 'traefik'
+          - traefik_gateway.resources[0].spec.listeners | selectattr('name', 'equalto', 'web') | list | length > 0
         fail_msg: "Gateway 'traefik-gateway' is not defined."
 
     - name: "Wait for helm values for the traefik release to be available."
