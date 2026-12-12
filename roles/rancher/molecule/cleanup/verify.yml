@@ -9,12 +9,12 @@
       kubernetes.core.k8s_info:
         kind: Namespace
         name: "cattle-system"
-      register: namespace_rancher
-      until: namespace_rancher.resources | length == 0
+      register: rancher_namespace_info
+      until: rancher_namespace_info.resources | length == 0
       retries: 30
       delay: 5
 
     - name: "Assert that 'cattle-system' namespace is removed."
       ansible.builtin.assert:
-        that: namespace_rancher.resources | length == 0
+        that: rancher_namespace_info.resources | length == 0
         fail_msg: "Namespace 'cattle-system' is still present."

@@ -27,18 +27,18 @@
       kubernetes.core.k8s_info:
         kind: Namespace
         name: "{{ metallb_namespace }}"
-      register: namespace_metallb
+      register: metallb_namespace_info
       until:
-        - namespace_metallb.resources | length > 0
-        - namespace_metallb.resources[0].status.phase == "Active"
+        - metallb_namespace_info.resources | length > 0
+        - metallb_namespace_info.resources[0].status.phase == "Active"
       retries: 30
       delay: 5
 
     - name: "Assert that 'metallb' namespace is active."
       ansible.builtin.assert:
         that:
-          - namespace_metallb.resources | length > 0
-          - namespace_metallb.resources[0].status.phase == "Active"
+          - metallb_namespace_info.resources | length > 0
+          - metallb_namespace_info.resources[0].status.phase == "Active"
         fail_msg: "Namespace '{{ metallb_namespace }}' is not active."
 
     - name: "Wait for 'echo-server' service to have an ip address."
@@ -46,12 +46,12 @@
         kind: Service
         name: "echo-server"
         namespace: "echo-server"
-      register: service
-      until: service.resources[0].status.loadBalancer.ingress[0].ip is defined
+      register: metallb_service
+      until: metallb_service.resources[0].status.loadBalancer.ingress[0].ip is defined
       retries: 30
       delay: 5
 
     - name: "Assert that 'echo-server' service has an ip address."
       ansible.builtin.assert:
-        that: service.resources[0].status.loadBalancer.ingress[0].ip is defined
+        that: metallb_service.resources[0].status.loadBalancer.ingress[0].ip is defined
         fail_msg: "Service 'echo-server' has no ip address."

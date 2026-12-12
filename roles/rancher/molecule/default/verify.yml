@@ -9,18 +9,18 @@
       kubernetes.core.k8s_info:
         kind: Namespace
         name: "cattle-system"
-      register: namespace_rancher
+      register: rancher_namespace_info
       until:
-        - namespace_rancher.resources | length > 0
-        - namespace_rancher.resources[0].status.phase == "Active"
+        - rancher_namespace_info.resources | length > 0
+        - rancher_namespace_info.resources[0].status.phase == "Active"
       retries: 30
       delay: 5
 
     - name: "Assert that 'cattle-system' namespace is active."
       ansible.builtin.assert:
         that:
-          - namespace_rancher.resources | length > 0
-          - namespace_rancher.resources[0].status.phase == "Active"
+          - rancher_namespace_info.resources | length > 0
+          - rancher_namespace_info.resources[0].status.phase == "Active"
         fail_msg: "Namespace 'cattle-system' is not active."
 
     - name: "Wait for 'rancher' Deployment to be deployed."
