@@ -15,6 +15,7 @@
 **Merged pull requests:**
 
 - feat\(deps\)!: Update devbox packages \(major\) [\#497](https://github.com/plopoyop/ansible-collection-kubernetes/pull/497) ([plopoyop](https://github.com/plopoyop))
+- feat\(deps\): update devbox packages [\#493](https://github.com/plopoyop/ansible-collection-kubernetes/pull/493) ([plopoyop](https://github.com/plopoyop))
 
 ## [12.3.0](https://github.com/plopoyop/ansible-collection-kubernetes/tree/12.3.0) (2026-12-08)
 
