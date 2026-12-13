@@ -1,6 +1,6 @@
 # Changelog
 
-## [12.4.0](https://github.com/plopoyop/ansible-collection-kubernetes/tree/12.4.0) (2026-12-12)
+## [12.4.0](https://github.com/plopoyop/ansible-collection-kubernetes/tree/12.4.0) (2026-12-13)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes/compare/12.3.0...12.4.0)
 
@@ -18,6 +18,7 @@
 
 **Merged pull requests:**
 
+- feat\(deps\): update python314packages.ansible \(15.0.0 → 15.1.0\) [\#500](https://github.com/plopoyop/ansible-collection-kubernetes/pull/500) ([plopoyop](https://github.com/plopoyop))
 - feat\(deps\)!: Update devbox packages \(major\) [\#497](https://github.com/plopoyop/ansible-collection-kubernetes/pull/497) ([plopoyop](https://github.com/plopoyop))
 - feat\(deps\): update devbox packages [\#493](https://github.com/plopoyop/ansible-collection-kubernetes/pull/493) ([plopoyop](https://github.com/plopoyop))
 
