@@ -1,5 +1,13 @@
 # Changelog
 
+## [12.5.0](https://github.com/plopoyop/ansible-collection-kubernetes/tree/12.5.0) (2026-12-16)
+
+[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes/compare/12.4.0...12.5.0)
+
+## ⛵ Helm Charts
+
+- feat\(helm\): update chart traefik \(43.2.0 → 43.3.0\) [\#501](https://github.com/plopoyop/ansible-collection-kubernetes/pull/501) ([plopoyop](https://github.com/plopoyop))
+
 ## [12.4.0](https://github.com/plopoyop/ansible-collection-kubernetes/tree/12.4.0) (2026-12-13)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes/compare/12.3.0...12.4.0)
