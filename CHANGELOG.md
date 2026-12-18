@@ -1,5 +1,13 @@
 # Changelog
 
+## [12.5.1](https://github.com/plopoyop/ansible-collection-kubernetes/tree/12.5.1) (2026-12-18)
+
+[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes/compare/12.5.0...12.5.1)
+
+## ⚙️ Dependencies
+
+- fix\(ci\): update renovatebot/github-action action \(v48.0.2 → v48.0.3\) [\#503](https://github.com/plopoyop/ansible-collection-kubernetes/pull/503) ([plopoyop](https://github.com/plopoyop))
+
 ## [12.5.0](https://github.com/plopoyop/ansible-collection-kubernetes/tree/12.5.0) (2026-12-16)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes/compare/12.4.0...12.5.0)
