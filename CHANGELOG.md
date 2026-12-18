@@ -10,6 +10,7 @@
 
 ## ⚙️ Dependencies
 
+- fix\(deps\): update pre-commit hook astral-sh/ruff-pre-commit \(v0.17.7 → v0.17.8\) [\#505](https://github.com/plopoyop/ansible-collection-kubernetes/pull/505) ([plopoyop](https://github.com/plopoyop))
 - fix\(ci\): update renovatebot/github-action action \(v48.0.2 → v48.0.3\) [\#503](https://github.com/plopoyop/ansible-collection-kubernetes/pull/503) ([plopoyop](https://github.com/plopoyop))
 
 ## [12.5.0](https://github.com/plopoyop/ansible-collection-kubernetes/tree/12.5.0) (2026-12-16)
