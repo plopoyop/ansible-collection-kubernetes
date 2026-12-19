@@ -6,6 +6,7 @@
 
 ## ⛵ Helm Charts
 
+- fix\(helm\): update chart traefik \(43.3.0 → 43.3.1\) [\#507](https://github.com/plopoyop/ansible-collection-kubernetes/pull/507) ([plopoyop](https://github.com/plopoyop))
 - feat\(helm\): update chart crowdsec-web-ui \(0.78.0 → 0.80.0\) [\#504](https://github.com/plopoyop/ansible-collection-kubernetes/pull/504) ([plopoyop](https://github.com/plopoyop))
 
 ## ⚙️ Dependencies
