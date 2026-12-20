@@ -1,11 +1,12 @@
 # Changelog
 
-## [12.6.0](https://github.com/plopoyop/ansible-collection-kubernetes/tree/12.6.0) (2026-12-19)
+## [12.6.0](https://github.com/plopoyop/ansible-collection-kubernetes/tree/12.6.0) (2026-12-20)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes/compare/12.5.0...12.6.0)
 
 ## ⛵ Helm Charts
 
+- feat\(helm\): update chart cert-manager \(1.21.3 → 1.22.0\) [\#508](https://github.com/plopoyop/ansible-collection-kubernetes/pull/508) ([plopoyop](https://github.com/plopoyop))
 - fix\(helm\): update chart traefik \(43.3.0 → 43.3.1\) [\#507](https://github.com/plopoyop/ansible-collection-kubernetes/pull/507) ([plopoyop](https://github.com/plopoyop))
 - feat\(helm\): update chart crowdsec-web-ui \(0.78.0 → 0.80.0\) [\#504](https://github.com/plopoyop/ansible-collection-kubernetes/pull/504) ([plopoyop](https://github.com/plopoyop))
 
