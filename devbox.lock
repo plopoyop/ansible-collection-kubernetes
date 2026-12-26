@@ -547,53 +547,53 @@
         }
       }
     },
-    "python314Packages.boto3@1.43.79": {
-      "last_modified": "2026-12-10T05:00:50Z",
-      "resolved": "github:NixOS/nixpkgs/aa994752b26810444f71141fd14eb427c0748824#python314Packages.boto3",
+    "python314Packages.boto3@1.43.124": {
+      "last_modified": "2026-12-24T13:03:40Z",
+      "resolved": "github:NixOS/nixpkgs/c6886d43ba48ee635b6fdd0959ce725b4d72efd2#python314Packages.boto3",
       "source": "devbox-search",
-      "version": "1.43.79",
+      "version": "1.43.124",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/qv8lpjdkh1wqq2khqs8nn3s5icq3yabm-python3.14-boto3-1.43.79",
+              "path": "/nix/store/bh4ima5rlkf4y3pnz3qzxdldlaq6ck2a-python3.14-boto3-1.43.124",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/rxbsgw68dg2qqd95qa25jj6a6l2xxx7n-python3.14-boto3-1.43.79-dist"
+              "path": "/nix/store/95cm4rzkiicif7fyrhm81qyz66v1snin-python3.14-boto3-1.43.124-dist"
             }
           ],
-          "store_path": "/nix/store/qv8lpjdkh1wqq2khqs8nn3s5icq3yabm-python3.14-boto3-1.43.79"
+          "store_path": "/nix/store/bh4ima5rlkf4y3pnz3qzxdldlaq6ck2a-python3.14-boto3-1.43.124"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/1na0qv83av4515i9bmd08x6ksp9ci267-python3.14-boto3-1.43.79",
+              "path": "/nix/store/rkhzrj0a1b983jw0psdcgw54h2k2ky0j-python3.14-boto3-1.43.124",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/7xd1q5v1m35jwig85xxksbpdf22y0axj-python3.14-boto3-1.43.79-dist"
+              "path": "/nix/store/cvcyv3hna6w3g4d08s5lrfv9qn04gq70-python3.14-boto3-1.43.124-dist"
             }
           ],
-          "store_path": "/nix/store/1na0qv83av4515i9bmd08x6ksp9ci267-python3.14-boto3-1.43.79"
+          "store_path": "/nix/store/rkhzrj0a1b983jw0psdcgw54h2k2ky0j-python3.14-boto3-1.43.124"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/nfqc1lcp3yr0i3zp0dall021q05kyh5j-python3.14-boto3-1.43.79",
+              "path": "/nix/store/6gcjwpwj8jzmi4169na3zcdgww7k4mpd-python3.14-boto3-1.43.124",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/b8bkwz36ivv6gs5sdcbk1llrcn5k41mg-python3.14-boto3-1.43.79-dist"
+              "path": "/nix/store/k2qgmvdq87gq9c01rbcvqmkzic1skwm5-python3.14-boto3-1.43.124-dist"
             }
           ],
-          "store_path": "/nix/store/nfqc1lcp3yr0i3zp0dall021q05kyh5j-python3.14-boto3-1.43.79"
+          "store_path": "/nix/store/6gcjwpwj8jzmi4169na3zcdgww7k4mpd-python3.14-boto3-1.43.124"
         }
       }
     },
@@ -775,53 +775,53 @@
         }
       }
     },
-    "python314Packages.moto@5.2.3": {
-      "last_modified": "2026-12-10T05:00:50Z",
-      "resolved": "github:NixOS/nixpkgs/aa994752b26810444f71141fd14eb427c0748824#python314Packages.moto",
+    "python314Packages.moto@5.2.7": {
+      "last_modified": "2026-12-24T13:03:40Z",
+      "resolved": "github:NixOS/nixpkgs/c6886d43ba48ee635b6fdd0959ce725b4d72efd2#python314Packages.moto",
       "source": "devbox-search",
-      "version": "5.2.3",
+      "version": "5.2.7",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/ccd0s1515zx1x6mkk79kn8g2afk68q62-python3.14-moto-5.2.3",
+              "path": "/nix/store/p8gllxdxpq4r9j0kafb2m8db9579z0kw-python3.14-moto-5.2.7",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/pfmqjnfmrfzvpr1lx73i9zvlwpwck63v-python3.14-moto-5.2.3-dist"
+              "path": "/nix/store/gw8mzrsja24wyn6nf0ry6j0ip9vc1w6l-python3.14-moto-5.2.7-dist"
             }
           ],
-          "store_path": "/nix/store/ccd0s1515zx1x6mkk79kn8g2afk68q62-python3.14-moto-5.2.3"
+          "store_path": "/nix/store/p8gllxdxpq4r9j0kafb2m8db9579z0kw-python3.14-moto-5.2.7"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/vda7vy9hqphi7n8f526kc170181xqb6n-python3.14-moto-5.2.3",
+              "path": "/nix/store/4x5lh80130vfns3a9ms62vvx9i868x73-python3.14-moto-5.2.7",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/majmp61h0nmkk7337c7i6jp0p530762i-python3.14-moto-5.2.3-dist"
+              "path": "/nix/store/xcywvrczjxaih6hrpqjjjlv2bjpzgxjq-python3.14-moto-5.2.7-dist"
             }
           ],
-          "store_path": "/nix/store/vda7vy9hqphi7n8f526kc170181xqb6n-python3.14-moto-5.2.3"
+          "store_path": "/nix/store/4x5lh80130vfns3a9ms62vvx9i868x73-python3.14-moto-5.2.7"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/4bfp607h7imczbbzlmny8ccjrdiy4wsz-python3.14-moto-5.2.3",
+              "path": "/nix/store/b6ddpqmv06mwkfp9yzqyd19y5i6wf3d7-python3.14-moto-5.2.7",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/5m30acx1a0fi6i3hdsw27b6rbw80xnz9-python3.14-moto-5.2.3-dist"
+              "path": "/nix/store/mydr41plhlbjwnincmdwm6npakjap9ys-python3.14-moto-5.2.7-dist"
             }
           ],
-          "store_path": "/nix/store/4bfp607h7imczbbzlmny8ccjrdiy4wsz-python3.14-moto-5.2.3"
+          "store_path": "/nix/store/b6ddpqmv06mwkfp9yzqyd19y5i6wf3d7-python3.14-moto-5.2.7"
         }
       }
     },
@@ -875,115 +875,115 @@
         }
       }
     },
-    "python314Packages.pytest@9.1.1": {
-      "last_modified": "2026-12-10T05:00:50Z",
-      "resolved": "github:NixOS/nixpkgs/aa994752b26810444f71141fd14eb427c0748824#python314Packages.pytest",
+    "python314Packages.pytest@9.2.0": {
+      "last_modified": "2026-12-24T13:03:40Z",
+      "resolved": "github:NixOS/nixpkgs/c6886d43ba48ee635b6fdd0959ce725b4d72efd2#python314Packages.pytest",
       "source": "devbox-search",
-      "version": "9.1.1",
+      "version": "9.2.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/m132w98hq55bz6apnrl554q6ghpb57pc-python3.14-pytest-9.1.1",
+              "path": "/nix/store/mj7xxwbmniq8gyqf03lfzw9p0mp59774-python3.14-pytest-9.2.0",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/kc46cpbsyicm8s389shnhpghmlgggpz8-python3.14-pytest-9.1.1-dist"
+              "path": "/nix/store/m6wiabybiqr1zhv3pslwpwz34gh7rnbc-python3.14-pytest-9.2.0-dist"
             },
             {
               "name": "testout",
-              "path": "/nix/store/7gkk3kdnh1bc9v6j718qvvfdqc2jb61r-python3.14-pytest-9.1.1-testout"
+              "path": "/nix/store/ww451ph4i18g2s3nz4ljimrb743y2kby-python3.14-pytest-9.2.0-testout"
             }
           ],
-          "store_path": "/nix/store/m132w98hq55bz6apnrl554q6ghpb57pc-python3.14-pytest-9.1.1"
+          "store_path": "/nix/store/mj7xxwbmniq8gyqf03lfzw9p0mp59774-python3.14-pytest-9.2.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/1gh1n7snhh2x7hx0gn4dw6xr5f7wpj23-python3.14-pytest-9.1.1",
+              "path": "/nix/store/vshhr6hyk9hx0ipjllfgdc57l63x3s1z-python3.14-pytest-9.2.0",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/lz7m4v4xbhb8mvzb883fwl06br4zsvr0-python3.14-pytest-9.1.1-dist"
+              "path": "/nix/store/209k4d7wzmmcgmdx2fr6icizqsjsyrnr-python3.14-pytest-9.2.0-dist"
             },
             {
               "name": "testout",
-              "path": "/nix/store/rk71pgiyx0vrlngwzx2rm8zcllr35j0k-python3.14-pytest-9.1.1-testout"
+              "path": "/nix/store/l052d1hz69qbi1q5355hv3bd9zpxvhjk-python3.14-pytest-9.2.0-testout"
             }
           ],
-          "store_path": "/nix/store/1gh1n7snhh2x7hx0gn4dw6xr5f7wpj23-python3.14-pytest-9.1.1"
+          "store_path": "/nix/store/vshhr6hyk9hx0ipjllfgdc57l63x3s1z-python3.14-pytest-9.2.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/9fkgiyhry8cx0qb9z79z90z3l04hdy1a-python3.14-pytest-9.1.1",
+              "path": "/nix/store/pj1jrpvasywq3wgdjs296hxrrg62iw14-python3.14-pytest-9.2.0",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/sc5shrhrq5fmcwyjxpn139qn39cb0mzm-python3.14-pytest-9.1.1-dist"
+              "path": "/nix/store/ny0373lqss10np0mzzlwcgja9dnpd5cf-python3.14-pytest-9.2.0-dist"
             },
             {
               "name": "testout",
-              "path": "/nix/store/0y2n8dsa6b44k06jmhws86jdr12glg7h-python3.14-pytest-9.1.1-testout"
+              "path": "/nix/store/csx3223rmlpqxfhpa7kx1dclscavv0i5-python3.14-pytest-9.2.0-testout"
             }
           ],
-          "store_path": "/nix/store/9fkgiyhry8cx0qb9z79z90z3l04hdy1a-python3.14-pytest-9.1.1"
+          "store_path": "/nix/store/pj1jrpvasywq3wgdjs296hxrrg62iw14-python3.14-pytest-9.2.0"
         }
       }
     },
-    "python314Packages.ruff@0.17.4": {
-      "last_modified": "2026-12-10T05:00:50Z",
-      "resolved": "github:NixOS/nixpkgs/aa994752b26810444f71141fd14eb427c0748824#python314Packages.ruff",
+    "python314Packages.ruff@0.17.6": {
+      "last_modified": "2026-12-24T13:03:40Z",
+      "resolved": "github:NixOS/nixpkgs/c6886d43ba48ee635b6fdd0959ce725b4d72efd2#python314Packages.ruff",
       "source": "devbox-search",
-      "version": "0.17.4",
+      "version": "0.17.6",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/v5d395ngnyc1liswlw9fm3z59lmi52l7-python3.14-ruff-0.17.4",
+              "path": "/nix/store/yzfgk21xx074ii7wrp9whccmspaj68ak-python3.14-ruff-0.17.6",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/myrwggjnlz0c88sbijapc7bd5f0snkiv-python3.14-ruff-0.17.4-dist"
+              "path": "/nix/store/qax9z6a20cz4l67y74185pfi7xcxdrl2-python3.14-ruff-0.17.6-dist"
             }
           ],
-          "store_path": "/nix/store/v5d395ngnyc1liswlw9fm3z59lmi52l7-python3.14-ruff-0.17.4"
+          "store_path": "/nix/store/yzfgk21xx074ii7wrp9whccmspaj68ak-python3.14-ruff-0.17.6"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/j56gh0rbm7zn1gnfgzbv22897phi30cm-python3.14-ruff-0.17.4",
+              "path": "/nix/store/9pmjwlxl0riy8vq7sl9grifjw2f6psgn-python3.14-ruff-0.17.6",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/bnvq6p29z0lflpmqa0vravkf38mj2afp-python3.14-ruff-0.17.4-dist"
+              "path": "/nix/store/cqr1qpmj650ffhd78rf9313qmh7gdk37-python3.14-ruff-0.17.6-dist"
             }
           ],
-          "store_path": "/nix/store/j56gh0rbm7zn1gnfgzbv22897phi30cm-python3.14-ruff-0.17.4"
+          "store_path": "/nix/store/9pmjwlxl0riy8vq7sl9grifjw2f6psgn-python3.14-ruff-0.17.6"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/b49mf44d6caac1lw9yavlppqwakxb04c-python3.14-ruff-0.17.4",
+              "path": "/nix/store/7bbk25snrgqwz646w73gii414m8j16zn-python3.14-ruff-0.17.6",
               "default": true
             },
             {
               "name": "dist",
-              "path": "/nix/store/ai46cl0cg5pw25xmbxl2vw7rgdxji4b0-python3.14-ruff-0.17.4-dist"
+              "path": "/nix/store/1i6rlw2c6ydlkrzcby0k1mi3z60xzsrk-python3.14-ruff-0.17.6-dist"
             }
           ],
-          "store_path": "/nix/store/b49mf44d6caac1lw9yavlppqwakxb04c-python3.14-ruff-0.17.4"
+          "store_path": "/nix/store/7bbk25snrgqwz646w73gii414m8j16zn-python3.14-ruff-0.17.6"
         }
       }
     },
