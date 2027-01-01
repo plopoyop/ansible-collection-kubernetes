@@ -10,7 +10,7 @@
       "kind@0.33.0",
       "kubectl@1.37.4",
       "kubernetes-helm@4.3.3",
-      "prek@0.6.1",
+      "prek@0.6.2",
       "python314Packages.ansible@15.1.0",
       "python314Packages.boto3@1.43.124",
       "python314Packages.kubernetes@35.0.0",
