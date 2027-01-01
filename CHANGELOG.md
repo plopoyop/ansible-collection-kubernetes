@@ -22,6 +22,7 @@
 
 **Merged pull requests:**
 
+- fix\(deps\): update prek \(0.6.1 → 0.6.2\) [\#513](https://github.com/plopoyop/ansible-collection-kubernetes/pull/513) ([plopoyop](https://github.com/plopoyop))
 - feat\(deps\): update devbox packages [\#511](https://github.com/plopoyop/ansible-collection-kubernetes/pull/511) ([plopoyop](https://github.com/plopoyop))
 
 ## [12.5.0](https://github.com/plopoyop/ansible-collection-kubernetes/tree/12.5.0) (2026-12-16)
