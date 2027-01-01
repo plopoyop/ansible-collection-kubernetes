@@ -6,6 +6,7 @@
 
 ## ⛵ Helm Charts
 
+- feat\(helm\): update chart crowdsec-web-ui \(0.82.0 → 0.85.0\) [\#514](https://github.com/plopoyop/ansible-collection-kubernetes/pull/514) ([plopoyop](https://github.com/plopoyop))
 - feat\(helm\): update chart traefik \(43.3.1 → 43.4.0\) [\#512](https://github.com/plopoyop/ansible-collection-kubernetes/pull/512) ([plopoyop](https://github.com/plopoyop))
 - feat\(helm\): update chart crowdsec-web-ui \(0.80.0 → 0.82.0\) [\#509](https://github.com/plopoyop/ansible-collection-kubernetes/pull/509) ([plopoyop](https://github.com/plopoyop))
 - feat\(helm\): update chart cert-manager \(1.21.3 → 1.22.0\) [\#508](https://github.com/plopoyop/ansible-collection-kubernetes/pull/508) ([plopoyop](https://github.com/plopoyop))
